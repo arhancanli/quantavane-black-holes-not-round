@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these results or the programs, please cite them as below."
+title: "Static charged black holes that branch off the round ones at the onset of instability"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-25
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-black-holes-not-round"
+preferred-citation:
+  type: article
+  title: "Static charged black holes that branch off the round ones at the onset of instability"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-black-holes-not-round"

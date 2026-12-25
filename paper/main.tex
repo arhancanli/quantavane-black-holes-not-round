@@ -1,0 +1,304 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2.4cm,top=2.2cm,bottom=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}{Lemma}\newtheorem{proposition}[lemma]{Proposition}
+\newcommand{\la}{\lambda}\newcommand{\ga}{\gamma}\newcommand{\ka}{\kappa}\newcommand{\ep}{\varepsilon}\newcommand{\ph}{\varphi}\newcommand{\ze}{\zeta}\newcommand{\tht}{\vartheta}
+\newcommand{\ce}{c_{\rm e}}\newcommand{\tr}{\operatorname{tr}}\newcommand{\pa}{\partial}\newcommand{\so}{\mathfrak{so}}
+\newcommand{\cR}{\mathcal R}\newcommand{\cL}{\mathcal L}\newcommand{\cS}{\mathcal S}\newcommand{\cB}{\mathcal B}\newcommand{\cG}{\mathcal G}
+\newcommand{\sE}{\mathsf E}\newcommand{\SM}{\mathbb S}\newcommand{\RR}{\mathbb R}\newcommand{\Sym}{\mathrm{Sym}_0}
+\newcommand{\RN}{Reissner--Nordstr\"om}\newcommand{\tfr}[2]{{\textstyle\frac{#1}{#2}}}
+\emergencystretch=1.5em
+\title{Static charged black holes that branch off the round ones at the onset of instability}
+\author{Arhan Canli\\[2pt]\small Quantavane\\\small\texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 25 December 2026. Not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+For a positive cosmological constant and $D\ge7$ dimensions the static charged black hole becomes unstable when its charge passes a critical value. At this charge Konoplya and Zhidenko found a static deformation, and Tanabe found static solutions that are not round, at leading order in $1/D$. We prove for every $D\ge7$ and every ratio of the two horizon radii that families of static charged black holes branch off the round one there, one for each symmetry $O(p)\times O(D-1-p)$. They are not spherically symmetric. For $p\ne(D-1)/2$, and for all ratios outside a discrete set, they exist on both sides of the critical charge. Compared with the round hole of the same cosmological constant, charge and event horizon area, the cosmological horizon of such a hole is larger where the round hole is unstable and smaller where it is not. For the same ratios there are no other static electric solutions close to the critical hole. That static charged holes with a positive cosmological constant need not be round was known: the sphere can be replaced by other Einstein metrics (Gibbons, Hartnoll and Pope). Those holes are not close to the round one. The proofs use three earlier preprints of the author, one of them computer-assisted for $D\ge8$. Nothing is shown about the stability of the new holes.
+\end{abstract}
+
+\section{What was known, and the results}
+We consider the Einstein--Maxwell equations with $\Lambda>0$ in $D=n+2$ dimensions,
+\begin{equation}\label{EM} R_{ab}=\tfr{2\Lambda}n\,g_{ab}+2F_{ac}F_b{}^c-\tfr1nF^2g_{ab},\qquad\nabla^aF_{ab}=0,\qquad dF=0 .\end{equation}
+Let $N=n-1$ and let $\ga$ be the round metric of $S^n$. The \emph{static hole} is the \RN--de~Sitter solution
+\begin{equation}\label{RN} ds^2=-f\,dt^2+\frac{dr^2}f+r^2\ga,\quad f=1-\la r^2-\frac{2M}{r^N}+\frac{Q^2}{r^{2N}},\quad F=\frac{\ce}{r^n}\,dr\wedge dt,\end{equation}
+with $\la=2\Lambda/(n(n+1))$, $Q^2=2\ce^2/(nN)$ and simple zeros $r_h<r_c$ of $f$, the event and the cosmological horizon. Up to a change of units it is a pair $(\rho,q)=(r_h/r_c,\,Q^2/r_h^{2N})$ with $0<\rho<1$ and $q$ below the extremal value. \emph{Hole} always means the region between the two horizons, with both future horizons. We say nothing about the interior or the region beyond $r_c$. A harmonic of degree $l$ \emph{grows} if there is a perturbation of scalar type with this $l$, proportional to $e^{\sigma t}$, $\operatorname{Re}\sigma>0$, that is regular at both future horizons and is no change of coordinates.
+
+\subsection{What was known}
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \emph{The instability and the static deformation.} R.~A.~Konoplya and A.~Zhidenko \cite{KZ} discovered numerically that the static holes are unstable for $D\ge7$ and large charge. At the threshold they found a static perturbation with $l=2$ and drew the shape of the perturbed hole. O.~J.~C.~Dias and J.~E.~Santos \cite{DS} explained the instability and found it also in $D=6$.
+\item \emph{The branch at large $D$.} K.~Tanabe \cite{Ta} constructed static solutions that are not round, at leading order in $1/D$, for each $l\ge2$ at the critical charge of this $l$; they depend on one angle. P.-C.~Li, C.-Y.~Zhang and B.~Chen \cite{LZC} called them lumpy black holes. In their simulations at large $D$ the hole settles to such a solution at the threshold, and is strongly time dependent above it. At this order all these holes have the same mass and entropy as the round one, and they exist only exactly at the critical charge, so nothing is said about its two sides.
+\item \emph{The limit $r_h\to r_c$.} There the region between the horizons becomes $dS_2\times S^n$ with a flux, and the threshold is known from R.~Bousso, O.~DeWolfe and R.~C.~Myers \cite{BDM} and from V.~Cardoso, M.~Lemos and M.~Marques \cite{CLM}. For $dS_4\times S^4$ S.~Kinoshita \cite{Kin} found numerically the branch of warped solutions through the marginal round one. S.~Kinoshita and S.~Mukohyama \cite{KiM} derived the first law and found, for this example, that the deformed solution has the larger entropy at equal flux where the round one is unstable, and the smaller one on the other side. Y.-K.~Lim \cite{Lim} did the perturbation theory for $dS_p\times S^q$; there the entropies agree up to second order, and a difference is expected at third order. More such solutions are in \cite{DZ}, and M.~Corman, W.~E.~East and M.~C.~Johnson \cite{CEJ} followed the non-linear evolution of unstable products, which in some cases leads to a warped solution. Theorems \ref{T2} and \ref{T3} show the same pattern for black holes.
+\item \emph{Other static holes that are not round.} In \eqref{RN} $\ga$ can be replaced by any Einstein metric with the same constant. G.~W.~Gibbons, S.~A.~Hartnoll and C.~N.~Pope \cite{GHP} used B\"ohm's Einstein metrics on $S^5$ to $S^9$, which are not homogeneous, and so got black holes in $7\le D\le11$ with the topology of the round ones; with $\Lambda>0$ they also gave static solutions without a hole that contradict uniqueness. Before, Gibbons, D.~Ida and T.~Shiromizu \cite{GIS} had given infinitely many static holes with the topology of the round ones that are not asymptotically flat. The same replacement works with charge; H.~Kodama and A.~Ishibashi \cite{KI} treat the perturbations of all these holes. So it was known that static holes with $\Lambda>0$, with or without charge, are not unique. These solutions are different from ours: they are not close to the round hole, and on them the strength of the field depends on $r$ only (Section \ref{sNS}). Without charge, in $D=4$, there are also static systems of several holes: numerically by Dias, Gibbons, Santos and B.~Way \cite{DGSW}, with a proof by S.~McCormick \cite{McC}.
+\item \emph{Input.} That $l=2$ has exactly one critical charge for each $\rho$ is shown in \cite{C}, that no other harmonic comes first in \cite{L2}, and the setting of the stationary problem is the one of \cite{R}. These are preprints of the author.
+\end{itemize}
+(Search of 25 December 2026: INSPIRE, titles on holes with $\Lambda>0$ that are deformed, lumpy, bumpy or not spherical, on uniqueness with a cosmological constant, and papers that cite \cite{KZ,DS,Ta,Kin,LZC,Lim,DZ,IMY}, partly filtered by words of the titles; DataCite, titles, also with the geometers' term ``electrostatic systems''; GitHub, repositories, issues and pull requests since July 2026, by words. In these lists we found no proof of existence for static charged holes near the round one at a fixed $D$. Not searched: Google Scholar, ADS, MathOverflow, HAL, Zenodo's own search, hexagonmath.org.)
+
+\subsection{Results}\label{sRes}
+For $D\ge7$ let $Q_2(\rho)$ be the critical charge of $l=2$: the harmonic $l=2$ grows if and only if $Q>Q_2$ \cite[Theorem 12]{C}. By \cite[Theorem 1]{L2} no harmonic grows for $Q\le Q_2$. So for every $\rho$ this is the charge at which the first growing mode appears. In units with $r_h=1$ we write $q_2=Q_2^2$.
+
+For $1\le p\le(D-1)/2$ let $G_p=O(p)\times O(D-1-p)\subset O(D-1)$. Up to a factor there is one harmonic of degree $2$ that is invariant under $G_p$,
+\[S_p=(n+1-p)|x'|^2-p\,|x''|^2,\qquad x=(x',x'')\in S^n,\ x'\in\RR^p .\]
+
+\begin{theorem}[the branch]\label{T1} Let $D\ge7$, $\Lambda>0$, $0<\rho<1$ and $1\le p\le(D-1)/2$. There are $e_0>0$ and a family $X(e)$, $|e|<e_0$, analytic in $e$, of static solutions of \eqref{EM} with this $\Lambda$ such that
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item[(a)] $X(0)$ is the static hole with ratio $\rho$ and charge $Q_2(\rho)$;
+\item[(b)] $X(e)$ is defined between two non-degenerate Killing horizons of $\pa_t$ with cross section $S^n$, is smooth up to both future horizons, and is invariant under $G_p$;
+\item[(c)] up to a diffeomorphism and a constant factor, which depends on $e$, the metric of the event horizon is $(1+2eS_p)\ga+O(e^2)$;
+\item[(d)] for $e\ne0$ $X(e)$ is not spherically symmetric: next to the event horizon there is an open set no open part of which is isometric to an open set of a spherically symmetric space-time. The scalar curvature of the event horizon is not constant.
+\end{enumerate}\end{theorem}
+By (d) the horizon is not an Einstein space. For $D=6$ the same holds for the ratios $\rho$ for which $Q_2$ exists; by \cite[Theorem 7]{C} these form an interval with end points near $0.4217$ and $0.6485$.
+
+\begin{theorem}[both sides]\label{T2} Let $D\ge7$. There is a real analytic function $g_D$ on $(0,1)$ such that, up to a scaling and in suitable coordinates, $X(e)$ differs by $O(e^2)$, apart from its part with $l=2$, from the static hole $(\rho,q(e))$ with
+\begin{equation}\label{slope} q(e)=q_2+(D-1-2p)\,g_D(\rho)\,e+O(e^2),\qquad\lim_{\rho\to1}g_D(\rho)=-\frac{2(n^2+7n-2)}{(n-1)(n-2)(n+5)} .\end{equation}
+So the zeros of $g_D$ are isolated in $(0,1)$ and there is none near $1$. If $p<(D-1)/2$ and $g_D(\rho)\ne0$, then for small $e\ne0$ of one sign the hole $X(e)$ has a larger charge, and for small $e\ne0$ of the other sign a smaller charge, than the critical static hole with the same $\Lambda$ and the same area of the event horizon. If $p=(D-1)/2$, then $X(-e)$ is a rotated $X(e)$ and $q(e)$ is even.
+\end{theorem}
+So for $D\ge7$ there are static charged holes arbitrarily close to a round one that are not round, also next to round holes on which no mode grows. Numerically we found no zero of $g_D$ (Section \ref{sProg}).
+
+\begin{theorem}[areas]\label{T3} Let $D\ge7$, $p<(D-1)/2$ and $g_D(\rho)\ne0$. For small $e\ne0$ compare $X(e)$ with the static hole that has the same $\Lambda$, the same charge and the same area $A_h$ of the event horizon. Then the areas of the cosmological horizons satisfy
+\begin{equation}\label{area} A_c(X(e))-A_c(\text{\rm static hole})=\frac{T}{12\,\ka_c}\,\bigl(q(e)-q_2\bigr)\,e^2+O(e^4),\qquad T>0,\end{equation}
+in units with $r_h=1$ for the hole $(\rho,q(e))$, where $\ka_c$ is the surface gravity and $T=T(\rho)$ is defined in \eqref{T}, with $u_0$ normalised as in Theorem \ref{T1}(c). So the cosmological horizon, and with it the sum of the two entropies, is larger for the deformed hole if $l=2$ grows on the static hole, and smaller if it does not. With the roles of the two horizons exchanged the same holds, with $\ka_h$.
+\end{theorem}
+The difference is of third order in $e$.
+
+\begin{theorem}[no others]\label{T4} Let $D\ge7$ and $g_D(\rho)\ne0$. Every static electric solution of \eqref{EM} close enough to the static hole $(\rho,Q_2(\rho))$, in the sense of Section \ref{sAll}, is up to isometry and scaling a static hole or a member of a family of Theorem \ref{T1} with some $p$, $1\le p\le(D-1)/2$, and a ratio near $\rho$. Let $\Lambda$ be fixed. For each pair $(A_h,Q)$ close to the critical one there is exactly one such solution of each type $p<(D-1)/2$ that is not round if $Q$ is not critical for this $A_h$, and none if it is.
+\end{theorem}
+So close to the critical hole there are $\lfloor(D-2)/2\rfloor$ types of deformed holes for each non-critical pair, and for odd $D$ possibly the type $p=(D-1)/2$, for which the side is open.
+
+\subsection{Which critical charge}\label{sWhich}
+$Q_2$ is the \emph{smallest} charge at which the static hole has a static perturbation with $l=2$ that is regular at both horizons and not a change of coordinates \cite[Theorem 12(d)]{C}. It need not be the only one. For $\rho=0.95$ our program finds at least two more in each of the dimensions $D=8,9,10,11,12,14$ that we tried. With the extremal charge $Q_{\rm ext}$ the values of $Q/Q_{\rm ext}$ are for example $0.804$, $0.979$ and $0.998$ in $D=8$, and $0.509$, $0.947$ and $0.995$ in $D=14$ (floating point; a grid of charges between $0.3$ and $0.9995\,Q_{\rm ext}$ was searched). It also finds static perturbations with $l=3$, from $D=10$ on, and with $l=4$ in $D=14$, all of them above $Q_2$. By \cite[Theorem 10]{C} $l=3$ has a critical charge already for some ratios in $D=8$ and $9$, which are not among those that we tried.
+
+This does not contradict the statement that there is exactly one critical charge \cite[Theorem 12]{C}. That statement is about the threshold of stability: $l=2$ grows if and only if $Q>Q_2$. A static perturbation is necessary for a threshold, but not sufficient. At each further charge the harmonic $l=2$ grows already, on both sides, and the static perturbation has a zero between the horizons, while the one at $Q_2$ has none.
+
+Theorems \ref{T1} to \ref{T4} are about $Q_2$. At a larger charge the proof of Theorem \ref{T1} works if no even $l\ge4$ has a static perturbation there and if the energy \eqref{En} of the static solution has a non-zero derivative with respect to the charge. We do not know this in general: the formula \eqref{dE} for the derivative has a sign only if the static solution has no zero. Proposition \ref{Psecond} shows both for the second charge if $\rho$ is close to $1$.
+
+\subsection{Uniqueness theorems}
+A uniqueness theorem for charged static holes with $\Lambda>0$ in $D\ge7$ would contradict our result. We know of none, and by \cite{GHP} there cannot be one without a further condition. The theorems that we know have a hypothesis that is not satisfied here. Hintz \cite{Hi}: near a \RN--de~Sitter hole all stationary solutions are Kerr--Newman--de~Sitter, for $D=4$, where no harmonic has a critical charge. D.~Katona \cite{Kat}: extremal horizons in $D=4$. H.~Kodama \cite{Ko}: no regular static perturbation with $l\ge2$, without charge. O.~Hijazi, S.~Montiel and S.~Raulot \cite{HMR}: vacuum, with a condition on the metric of a horizon. A.~Ishibashi, S.~Matsumoto and Y.~Yoneo \cite{IMY} study static holes with matter for $\Lambda>0$ in every $D$; their metrics are $-\mu e^{-2\delta}dt^2+dr^2/\mu+r^2\ga$ with functions $\mu(r)$, $\delta(r)$ and one fixed Einstein metric $\ga$, and they point out that a $\ga$ that depends on $r$ as well is not covered. Our holes are not of this form.
+
+\subsection{What is not shown}\label{sNot}
+(1) \emph{Stability.} We do not decide whether the new holes have growing modes. (2) \emph{Evolution.} We make no statement about what the unstable round hole evolves to, and none that nature prefers the new holes. A larger area is a comparison of two solutions, not an evolution. (3) \emph{Size.} $e_0$ is not computed; we say nothing about large deformations, spots or rings. (4) \emph{Side.} For $p=(D-1)/2$ and at zeros of $g_D$, if there are any, the side and the areas are open. (5) \emph{Other dimensions.} For $D=6$ only Theorem \ref{T1} is shown, for the ratios named there. For $D\le5$ there is no critical charge, and we have no result. (6) \emph{Larger charges} at which the round hole has further static perturbations are treated only for $\rho$ near $1$ (Section \ref{sWhich}). (7) \emph{Input.} The proofs use \cite{C}, \cite{L2} and \cite{R}, preprints that have not been reviewed by a journal; \cite{L2} is computer-assisted for $D\ge8$. It is used to exclude that another harmonic has a static perturbation at $Q_2$. Without it Theorems \ref{T1} to \ref{T3} hold for all $\rho$ outside a discrete set (end of Section \ref{sKer}).
+
+\subsection{The idea}
+At $Q=Q_2$ the round hole is neutral against one deformation of each type $p$. The static equations between the two horizons are an elliptic problem on a closed manifold, $S^2\times S^n$, because $\Lambda>0$ gives two horizons and a compact region. If in such a problem one direction becomes neutral when a parameter, the charge, passes a value, and does so with non-zero speed, a curve of new solutions branches off \cite{CR}. The speed is the derivative of an energy with respect to the charge, and its sign is known from \cite{C}. In the limit $\rho\to1$ the neutral deformation is constant along $dS_2$, and everything can be computed from one function on $S^n$. This gives the side and the sign of $T$ there, and analyticity in $\rho$ carries both to smaller ratios.
+
+\section{Setting}\label{sSet}
+\subsection{Fields}
+We use units with $r_h=1$ and fix $r_c=1/\rho$; $I=[1,r_c]$. Then $\Lambda=\Lambda(\rho,q)$, and $\la=\la_0(1-qs_c)$ with $\la_0,s_c>0$ that depend on $\rho$. Let $s=r^{-N}$, $x=2M$, $\dot X=r\,dX/dr$, $y=\dot f$, $B=y-2f$, $\mu=2nNqs^2$. Let
+\[\sE_1=\mathrm{Ric}-\tfr12Rg+\Lambda g-2\bigl(F_{ac}F_b{}^c-\tfr14F^2g\bigr),\qquad(\sE_2)_b=\nabla^aF_{ab},\qquad\cS=\int\sqrt{-g}\,(R-2\Lambda-F^2),\]
+where the integral is over $I\times S^n$, per unit of $t$. For $u=(h,a)$, $\delta g=h$, $\delta F=da$, the derivative of $\cS$ is $\langle\sE,u\rangle=\int(-\sE_1^{ab}h_{ab}+4\sE_2^ba_b)\,\mathrm{vol}$ for the fields used below.
+
+Let $\cR$ be the space of the fields that do not depend on $t$ and are near each horizon combinations of $dr$, $f\,dt$, $dz^i$ and $f^{-1}dr^2-f\,dt^2$ with coefficients that are smooth up to the horizon. Put $t=-it_E$ and replace $dt_E$ by $d\theta/\ka(r)$, where $\ka$ is the surface gravity near each horizon. Then $\cR$ becomes the space of the smooth $\theta$-invariant tensor fields on $S^2\times S^n$, and this space does not depend on $q$. In this paper only \emph{even} fields occur, that is, fields that are invariant under $t\mapsto-t$, $A\mapsto-A$: the metric is static and $F=d\Psi\wedge dt$.
+
+Let $\eta(r)=1$ near $r_h$, $=0$ near $r_c$, $\tau=(\tau_h,\tau_c,\tau_0)$, $\tau(r)=\tau_h\eta+\tau_c(1-\eta)$, and let $J$ be the map $dt\mapsto e^{\tau(r)}dt$. For $u=(h,a)\in\cR$ put
+\begin{align}\label{Phi}&g=J(g_q+h),\quad F=JF_q+\tau_0\eta'dr\wedge dt+d(Ja),\qquad C=\delta_{Jg_q}(Jh),\quad c=\delta_{Jg_q}(Ja),\nonumber\\
+&\Phi(q;\tau,u)=J^{-1}\bigl(\sE_1(g,F)+\delta_g^*C,\ \sE_2(g,F)-dc\bigr),\end{align}
+where $(g_q,F_q)$ is the static hole. $\Phi$ is analytic from a neighbourhood of $(q_2,0,0)$ in $\RR\times\RR^3\times\cR^{j+2}$ to $\cR^j$ (H\"older spaces $C^{j,1/2}$ on $S^2\times S^n$), and $\Phi(q;0,0)=0$. Let $\cL_q=\pa_u\Phi(q;0,0)$.
+
+\subsection{Input}\label{sInp}
+\emph{From \cite[Sections 3, 5.3, 5.4]{R}, for every static hole.} (R1) $\cL_q$ is elliptic, symmetric for $\langle\cdot,\cdot\rangle$, and has index $0$ on each type of harmonics. Its kernel is $\{\sE'(u)=0,\ \delta h=0,\ \delta a=0\}$. Every $u\in\cR$ with $\sE'(u)=0$ has a representative in $\ker\cL_q$ modulo changes of coordinates and of the potential, and only $0$ is a pure change of this kind in $\ker\cL_q$. (R2) Regular static perturbations with $l=1$, and those of vector and tensor type, are such changes or rotations; rotations are odd. (R3) For $l=0$ the map $(\tau,u)\mapsto\cL_qu+\pa_\tau\Phi\,\tau$ is onto and has a kernel $K_3$ of dimension $3$: changes of $M$, of $Q$ and of the unit of time. (R4) The Killing fields of the hole in $\cR$ are spanned by $\pa_t$ and $\so(n+1)$.
+
+\emph{Scalar type, $l\ge2$} \cite[Section 3]{R}. Let $\SM$ be a harmonic, $k^2=l(l+N)$, $m=k^2-n>0$. Up to changes of coordinates an even perturbation is
+\begin{equation}\label{gf} h=-2f\alpha\,\SM\,dt^2+2f^{-1}\beta\,\SM\,dr^2+2r^2G\,\SM\,\ga,\quad a=\psi\,\SM\,dt,\quad\ph=-\frac{r^n\psi'+\ce(nG-\alpha-\beta)}{\ce k^2},\end{equation}
+with $\alpha,\beta,G,\psi/f$ smooth and $\alpha-\beta=O(f)$. Put $H=k^2+\frac n2B$. The equations are
+\begin{align}\label{e1}&\alpha+\beta+(n-2)G=0,\\\label{e2}&-\dot\alpha-N\dot G+\beta\Bigl(N+\frac y{2f}\Bigr)+\alpha\Bigl(1-\frac y{2f}\Bigr)=\frac\mu2\dot\ph,\\
+\label{e3}&\tfr n2y(\dot G-\beta)-H\alpha-NmG=\frac\mu2\bigl(nf\dot\ph+k^2\ph+nG\bigr),\\
+\label{e4}&(f\dot\ph)^{\textstyle\cdot}=Nf\dot\ph+k^2\ph+nG-\alpha-\beta,\qquad\psi=-\ce fr^{1-n}\dot\ph .\end{align}
+With $\ze$ defined by $2f\dot G=BG+2f\beta+\frac{k^2}n\ze$ and $Y=r^N(2G-\ze)$ they imply
+\begin{equation}\label{b1} f(\dot Y+r^N\mu\ph)+\tfr{k^2}nY=\tfr{2H}n\,r^NG .\end{equation}
+Let $A>0$ be the root of $A^2-(n+1)xA=4mq$ and
+\begin{align*}&H_+=1-\frac{2nqs}A,\qquad H_-=m+\frac n2As,\qquad L_+=AH_+,\qquad L_-=-\frac{4q}AH_-,\\&U=\frac{k^2[2m-(n-2)As]}{2H_-},\qquad h_-=r^{n/2-1}H_- .\end{align*}
+One has $H=H_+H_->0$, $L_+>0>L_-$. The functions $u_\pm=Y+L_\pm\ph$ satisfy separate equations; a solution $u_+$ that is smooth on $I$ is $0$; and
+\begin{equation}\label{mas}\Bigl(\frac{fu_-'}{h_-^2}\Bigr)'=\frac{U\,u_-}{r^2h_-^2} .\end{equation}
+
+\emph{From \cite{C} and \cite{L2}.} (C1) \cite[Theorem 12, Lemma 9(a)]{C} At $Q=Q_2$ \eqref{mas} with $l=2$ has, up to a factor, exactly one solution $u_-$ that is bounded at both horizons. It is smooth and positive on $I$. (C2) \cite[Lemma 9(b)]{C} Let two holes have the same $\rho$. If $l$ does not grow for the one with the larger charge, then the other one is not a limit of holes for which $l$ grows, and it has no solution $u_-\ne0$ that is bounded at both horizons. (C3) \cite[Theorem 1]{L2} If a harmonic $l\ge3$ grows for some charge, it has a critical charge $Q_l$, and $Q_2<Q_l$. (C4) \cite[Section 9]{C} Let
+\begin{equation}\label{En} E_q[u]=\int_I\Bigl(fu'^2+\frac U{r^2}u^2\Bigr)\frac{dr}{h_-^2} .\end{equation}
+If $u$ is a solution of \eqref{mas} smooth on $I$, then, at fixed $\rho$, with $\varkappa=k^2/n$ and $w=\frac n2As/H_-$,
+\begin{equation}\label{dE}\frac{\pa E_q}{\pa q}[u]=\int_I\Bigl(\frac{\pa f}{\pa q}\,u'^2-2N\frac{\pa w}{\pa q}\,\frac{u\,(\varkappa u+rfu')}{r^2}\Bigr)\frac{dr}{h_-^2},\qquad\frac{\pa f}{\pa q}<0<\frac{\pa w}{\pa q}\ \text{ inside }I .\end{equation}
+If $u$ has no zero, then $u(\varkappa u+rfu')>0$ \cite[Lemma 8(b)]{C}, so the derivative is negative. By (C2) and \cite[Lemma 8(a)]{C} this is so exactly at the critical charge of the harmonic. If $u$ has a zero between the horizons, the second term changes its sign there, and nothing follows.
+
+\section{The static perturbation as a regular field}
+In \cite{R} it is used that a regular perturbation gives a solution of \eqref{mas}. Here we need the converse.
+\begin{lemma}\label{Lreg} Let $q>0$, $l\ge2$, and let $u_-\ne0$ be a solution of \eqref{mas} that is smooth on $I$. There is exactly one $u_0\in\cR$ of the form \eqref{gf} with $\sE'(u_0)=0$, $u_+=0$ and this $u_-$. Moreover $G(1)=\frac{k^2}{2H(1)}Y(1)\ne0$.\end{lemma}
+\begin{proof} \emph{Construction.} Put $\ph=-u_-/(L_+-L_-)$ and $Y=-L_+\ph$, so $u_+=0$. Define $G$ by \eqref{b1}, $\ze=2G-r^{-N}Y$, $\beta$ by
+\begin{equation}\label{a3} 4fH\beta=-k^2y\ze-nyBG+f\bigl[-4(n-2)H+4Nm+2n\mu\bigr]G+2\mu f\bigl(k^2\ph+nf\dot\ph\bigr),\end{equation}
+which is \eqref{e3} with \eqref{e1} and the definition of $\ze$ inserted, then $\alpha$ by \eqref{e1} and $\psi$ by \eqref{e4}.
+
+\emph{Equations.} On the open interval consider the linear system that consists of the definition of $\ze$, of \eqref{a3}, of \eqref{e4} with \eqref{e1}, and of $\dot\ze+N\ze=2\beta+2NG+\mu\ph$. Its order is four. By \cite[Lemma 3]{R} its solutions are mapped to pairs of solutions $(u_+,u_-)$, a space of dimension four. The map is injective: $u_\pm=0$ gives $\ph=Y=0$, then $G=0$ by \eqref{b1}, and $\ze=0$. So it is bijective, and its inverse is the construction. By the identity in \cite[proof of Lemma 2]{R} the derivative of \eqref{a3} is a combination of the equations of this system and of $4fH$ times \eqref{e2}. So \eqref{e2} holds too. \eqref{e1} to \eqref{e4} are the trace-free $ij$, the $ri$, the $rr$ and the Maxwell equations. The $i$ component of the linearised Bianchi identity gives the trace of the $ij$ equations, since $l\ge1$; then its $r$ component gives $f'(\sE_1')_{tt}=0$.
+
+\emph{Regularity.} $\ph,Y,G,\ze$ and $f\beta$ are smooth on $I$. At $f=0$ the definition of $\ze$ gives $k^2\ze+nBG=-2n\,(f\beta)$, and \eqref{a3} gives $4H(f\beta)=2ny\,(f\beta)$. There $2H-ny=2k^2$, so $f\beta=0$ and $\beta$ is smooth. In \eqref{e2} the only singular term is $(\beta-\alpha)\frac y{2f}$, and $y\ne0$ at both ends. So $\alpha-\beta=O(f)$ and $u_0\in\cR$.
+
+\emph{Value at $r_h$.} \eqref{b1} at $f=0$ gives the formula. $u_-=Y(L_+-L_-)/L_+$, and $u_-(1)\ne0$, because the solution of \eqref{mas} that is smooth at the simple zero $r=1$ of $f$ is fixed by its value there.\end{proof}
+
+\section{The kernel at the critical charge, and the speed}\label{sKer}
+\begin{lemma}\label{Lker} At $q=q_2$ the kernel of $\cL_q$ on the even fields with $l\ne0$ consists of the fields $u_M$ of Lemma \ref{Lreg} (plus a change of coordinates) with $l=2$, the $u_-$ of (C1) and $\SM=S_M(x)=x^TMx$, where $M$ is a real symmetric matrix of size $n+1$ with trace $0$. On the fields that are invariant under $G_p$ it is spanned by one field $u_0$, with $\SM=S_p$. For $q\ne q_2$ near $q_2$ it is $0$.\end{lemma}
+\begin{proof} By (R2) only the scalar type with $l\ge2$ contributes. Let $l\ge3$. If $l$ grows for some charge, then $Q_2<Q_l$ by (C3), and $l$ does not grow for a charge between them; if $l$ grows for no charge, take any larger charge. In both cases (C2) shows that there is no static solution at $Q_2$. For $l=2$ use (C1) and Lemma \ref{Lreg}. The harmonics of degree $2$ are the $S_M$, and $S_M$ is invariant under $G_p$ if and only if $M$ is a multiple of $M_p=\mathrm{diag}(n+1-p,\dots,-p,\dots)$, with $p$ entries $n+1-p$. The last statement follows from the next lemma.\end{proof}
+
+\begin{lemma}\label{Lspeed} Let $u_0\ne0$ be in the kernel of Lemma \ref{Lker}, and
+\begin{equation}\label{T} T=\frac{d}{dq}\Big|_{q_2}\langle\cL_qu_0,u_0\rangle=\frac{d}{dq}\Big|_{q_2}\cS_q''[u_0,u_0]\end{equation}
+at fixed $\rho$. Then $T\ne0$.\end{lemma}
+\begin{proof} The two derivatives agree: the difference of the forms is quadratic in $C$ and $c$, which are zero for $u_0$ at $q_2$. Since $\cS_{q_2}''[u_0,\cdot]=0$ on $\cR$, $u_0$ may be continued to $q\ne q_2$ as an element of $\cR$ in any smooth way. Suppose $T=0$. By symmetry the range of $\cL_{q_2}$ on the fields with $\SM=S_M$, $M$ fixed, is the annihilator of $u_0$. So there is $w\in\cR$ with $(\pa_q\cL)u_0=-\cL_{q_2}w$, and $v_e=u_0+ew$ satisfies $\cL_{q_2+e}v_e=O(e^2)$.
+
+\emph{The gauge terms are $O(e^2)$.} At the hole $q_2+e$ the linearised Bianchi identities hold exactly. As in \cite[Section 5.3]{R} they give $\delta dc=O(e^2)$ and $\delta\delta^*C=O(e^2)$ for $C=\delta h$, $c=\delta a$ of $v_e$. Since $C$ and $c$ are orthogonal to the Killing fields and the constants, $C,c=O(e^2)$, and $\sE'_{q_2+e}(v_e)=O(e^2)$.
+
+\emph{Master field.} Bring $v_e$ to the form \eqref{gf} at the hole $q_2+e$. The functions $\alpha,\beta,G,\psi,u_\pm$ are smooth in $(e,r)$ up to the horizons. At each fixed $r$ inside $I$ equations \eqref{e1} to \eqref{e4} hold up to $O(e^2)$, and \eqref{mas} is derived from them by finitely many derivatives and divisions by $f$, $H$ and $y$; the zeros of $y$ are isolated. So with $u^1=\pa_eu_-|_{e=0}$, which is smooth on $I$, $P_q=f/h_-^2$ and $W_q=U/(r^2h_-^2)$,
+\[(P\,u^{1\prime})'-W\,u^1+(\pa_qP\,u_-')'-\pa_qW\,u_-=0 .\]
+Multiply by $u_-$ and integrate over $I$. $P$ and $\pa_qP$ vanish at both ends, since $r_h$ and $r_c$ are fixed. The first two terms give $\int u^1[(Pu_-')'-Wu_-]=0$, the others $-\pa_qE_q[u_-]$. So $\pa_qE_q[u_-]=0$, which contradicts (C4). (The first variation of $E_q$ at $u_-$ is zero, so it does not matter whether $u_-$ or $u_-/h_-$ is kept fixed.)\end{proof}
+
+\emph{$Q_2(\rho)$ is analytic, and $T$ has a constant sign.} The equation $\cL_qu=0$ on the $G_p$-invariant fields with $l=2$ reduces near $(\rho,q_2)$ to one analytic equation $b(\rho,q)=0$ with $\pa_qb=T\ne0$. So its solutions form an analytic curve. $q_2(\rho)$ is continuous: growth is an open condition, and by (C2) a hole with $Q<Q_2$ is no limit of holes on which $l=2$ grows. So this curve is $q_2(\rho)$. The field $u_0$, normalised by $G(1)=1$, depends analytically on $\rho$, and $T(\rho)$ is analytic and has no zero on $(0,1)$.
+
+\emph{Without \cite{L2}.} On $G_p$-invariant fields the argument above fails only where some even $l$ with $4\le l\le D-4$ has a static solution at $(\rho,Q_2(\rho))$: the larger $l$ grow for no charge \cite[Theorem 6]{C}, and for odd $l$ there is no $G_p$-invariant harmonic. By \cite[Section 4]{R} such a coincidence is a zero of an analytic function of $\rho$. For $\rho\to1$ there is none, by Section \ref{sLim}, where $\sigma_->0$ for $l\ge3$. So the ratios where it fails are isolated in $(0,1)$. For $D=7$ there are none.
+
+\section{The branch: proof of Theorem \ref{T1}}\label{sBr}
+Let $\cR_p$ be the even $G_p$-invariant fields and $\mathcal Y\subset\RR^3\oplus\cR_p$ a closed complement of $K_3$ in the part with $l=0$, together with all other harmonics. By (R3) and Lemma \ref{Lker} the derivative of $\Phi(q_2;\cdot)$ on $\mathcal Y$ has the kernel $\RR u_0$ and the range $u_0^\perp$, and by Lemma \ref{Lspeed} $(\pa_q\cL)u_0$ is not in the range. So the theorem of Crandall and Rabinowitz \cite{CR}, in its analytic form, applies. Near $(q_2,0)$ the zeros of $\Phi$ in $\RR\times\mathcal Y$ are the static holes and one analytic curve
+\begin{equation}\label{curve}(q(e),\tau(e),u(e)),\qquad u(e)=e\,u_0+O(e^2),\quad\tau(e)=O(e^2),\end{equation}
+which also depends analytically on $\rho$. ($\tau$ belongs to $l=0$, so it has no term of first order.)
+
+\emph{The field equations hold.} From $\Phi=0$ and the Bianchi identities, $\delta_gdc=0$ and $\delta_g\delta_g^*C=\pm2F(dc,\cdot)$. This is a linear elliptic system for $(C,c)$ of index $0$ that is close to the one of the static hole. On $G_p$-invariant fields the kernel of the latter is spanned by $(\pa_t,0)$ and $(0,1)$, because no element of $\so(n+1)$ except $0$ is invariant under $O(p)\times O(n+1-p)$. The perturbed kernel contains these two elements, so it is spanned by them. So $C$ is a Killing field, $dc=0$ and $\sE=0$.
+
+\emph{Horizons.} As in \cite[Section 5.6]{R}, now without rotation, the solution is real, has Lorentzian signature, is smooth up to both future horizons, and these are Killing horizons of $\pa_t$ with surface gravities $e^{\tau_h}\ka_h$ and $e^{\tau_c}\ka_c$. Even fields are static. The solution has the cosmological constant $\Lambda(\rho,q(e))$, and a constant scaling gives the prescribed one.
+
+\emph{(c).} Before the scaling the horizon stays at $r=1$. A change of coordinates of $S^n$ brings $u_0$ there to the form \eqref{gf}; we normalise by $G(1)=1$ (Lemma \ref{Lreg}). The scaling multiplies the metric by $\Lambda(\rho,q(e))$ divided by the prescribed constant. If $q'(0)\ne0$, this factor changes at first order in $e$.
+
+\emph{$D=6$.} (C1), (C2), (C4) hold if $Q_2$ exists, and only $l=2$ can have a static solution, by \cite[Theorem 6]{C} and (C2). So the proof is the same.
+
+\subsection{Not spherically symmetric: proof of (d)}\label{sNS}
+\emph{The horizon.} The scalar curvature of $(1+2eS_p)\ga+O(e^2)$ is $nN+2eNm\,S_p+O(e^2)$ with $m=n+2$, not constant for small $e\ne0$.
+
+\emph{Space-time.} For a static electric field the Ricci tensor \eqref{EM} has the eigenvalues $\frac{2\Lambda}n-\frac{2N}n\mathsf e^2$ (twice) and $\frac{2\Lambda}n+\frac2n\mathsf e^2$ ($n$ times), $\mathsf e^2=-\frac12F^2$. Since $n>2$, $\mathsf e>0$ is determined by the metric. Put $N_1=\mathsf e$, $N_2=|\nabla\mathsf e|^2$. For the static hole $\mathsf e=\ce r^{-n}=:\mathsf e_0$. In the form \eqref{gf} the first order of $\mathsf e$ is $\epsilon(r)S_p$ with $\epsilon=\psi'-(\alpha+\beta)\mathsf e_0=-\ce r^{-n}(k^2\ph+nG)$. At $r=1$ we insert $\ph=-Y/L_+$ and $G=k^2Y/(2H)$:
+\begin{equation}\label{eps}\epsilon(1)=-\ce k^2Y\Bigl[\frac n{2H}-\frac1{AH_+}\Bigr]=\frac{\ce\,m\,k^2\,Y(1)}{A\,H(1)}\ne0,\end{equation}
+since $nA-2H_-=-2m$ at $s=1$. The derivative of $N_2$ in the direction of the sphere vanishes at $f=0$ to first order in $e$. So at $r=1$
+\begin{equation}\label{wedge} dN_1\wedge dN_2=-e\,f'(1)\,\mathsf e_0'(1)^2\,\epsilon(1)\,dr\wedge dS_p+O(e^2).\end{equation}
+A change of coordinates does not alter the first order, because $N_2$ is a function of $N_1$ for $e=0$. So for small $e\ne0$ there is an open set $\mathcal O$ next to the event horizon with $dN_1\wedge dN_2\ne0$. Suppose that an open part of $\mathcal O$ is isometric to a part of a space-time on which $\so(n+1)$ acts by Killing fields with orbits of dimension $n$. The isotropy algebra $\so(n)$ acts irreducibly on the tangent space of an orbit, so the orbit carries a definite metric or the metric $0$. $N_1$ and $N_2$ are constant on the orbits, and their common level sets have dimension $n$. So the orbits are open in these level sets. But $\pa_t$ is tangent to the level sets and time-like for $r>r_h$, and a negative definite subspace has dimension at most $1<n$: a contradiction. This proves Theorem \ref{T1}.\hfill$\Box$
+
+If $\ga$ in \eqref{RN} is replaced by another Einstein metric, $N_1$ and $N_2$ depend on $r$ only and $dN_1\wedge dN_2=0$. So the holes $X(e)$, $e\ne0$, are none of those of \cite{GHP}.
+
+\section{The limit $\rho\to1$ and the side: proof of Theorem \ref{T2}}\label{sLim}
+\subsection{The slope}
+Pair $\Phi(q(e);\tau(e),u(e))=0$ with $u_0$ and take the terms with $e^2$. The gauge term gives nothing, since $C$ is linear in $h$ and zero for $u_0$, and $\tau$ belongs to $l=0$. So
+\begin{equation}\label{q1} q'(0)=-\frac{\cS'''[u_0,u_0,u_0]}{2T} .\end{equation}
+Since $\cS'=0$ at the hole and $\cS''[u_0,\cdot]=0$ on $\cR$ at $q_2$, $\cS'''$ can be computed along any curve of regular fields whose tangent is $u_0$ up to a change of coordinates.
+
+\emph{Dependence on $p$.} On the fields $u_M$ the cubic form $\cS'''$ is invariant under $O(n+1)$, so it is a multiple of $\tr M^3$, and $T$ is a multiple of $\tr M^2$, with factors that do not depend on $M$. For $M_p$ one has $\tr M_p^3=(n+1-2p)\tr M_p^2$. This gives \eqref{slope} with one function $g_D$, which is analytic because $u_0$, $T$ and $\cS'''$ are and $T\ne0$. For $p=(n+1)/2$ the exchange of $x'$ and $x''$ maps $S_p$ to $-S_p$, so by the uniqueness of the curve $X(-e)$ is the image of $X(e)$ and $q(-e)=q(e)$.
+
+\subsection{The limit}
+Let $r=1+d\,(1+X)$, $X\in[-1,1]$, $r_c=1+2d$ and $t=\hat t/d$. Since $f$ vanishes at both ends and is analytic in $(r,d,q)$, $f=d^2(1-X^2)\,\hat F(X;d,q)$ with $\hat F$ analytic, $\hat F(X;0,q)=-\frac12f''(1)|_{d=0}=N(1-nq)=:F_0$, and
+\[g_q=-(1-X^2)\hat F\,d\hat t^2+\frac{dX^2}{(1-X^2)\hat F}+(1+d(1+X))^2\ga,\qquad F_q=\ce\,r^{-n}\,dX\wedge d\hat t .\]
+This is analytic in $(d,q)$ up to $d=0$, where it is $dS_2\times S^n$, as long as $F_0>0$. The spaces and the operators on the harmonics with $l\ge2$ extend analytically to $d=0$, and (R1) holds there with the same proof on these harmonics.
+
+At $d=0$ let $\mathfrak f=(1-X^2)F_0$ and $'=d/dX$. In the limit \eqref{e4} is $(\mathfrak f\ph')'=k^2\ph+2NG$. With $\alpha=-\frac{n-2}2G+\xi$, \eqref{e1} to \eqref{e3} become
+\[(\mathfrak f\xi)'=-\mathfrak f\bigl(\tfr n2G+\tfr\mu2\ph\bigr)',\qquad\tfr n2\mathfrak f'G'-k^2\alpha-NmG=\tfr\mu2(k^2\ph+nG),\qquad\mu=2nNq .\]
+Multiply the last equation by $\mathfrak f$ and differentiate. The terms with $\mathfrak fG'$ cancel, and after division by $\mathfrak f'$ one has $(\mathfrak fG')'=(k^2-2F_0)G+2Nqk^2\,\ph$. This system for $(\ph,G)$ has constant coefficients with the eigenvalues
+\begin{equation}\label{sig}\sigma_\pm=k^2-F_0\pm\sqrt{F_0^2+4N^2qk^2},\end{equation}
+and solutions that are smooth at $X=\pm1$ exist only for an eigenvalue $-F_0\,j(j+1)$, $j=0,1,2,\dots$, with the Legendre polynomial of degree $j$. $\sigma_+>0$. One has $\sigma_-=0$ if and only if $k^2=2F_0+4N^2q=2N(1+(n-2)q)$. For $l=2$ this is $q=\hat q=\frac2{N(n-2)}$, the threshold of \cite{BDM,CLM}, and $\hat q<\frac1n$ if and only if $n^2-5n+2>0$, that is $D\ge7$. For $l\ge3$ $\sigma_->0$ at $\hat q$. At $\hat q$ the solution for $l=2$ is $G=1$, $\ph=-2N/k^2$, $\xi=0$. For $\rho\to1$ $q_2(\rho)\to\hat q$: the harmonic $l=2$ grows if and only if some function has negative energy \eqref{En} \cite[Section 9]{C}. For $l=2$ $U$ tends to $\sigma_-$, uniformly on $I$ and for $q$ in a compact part of $[0,\frac1n)$. For $q<\hat q$ this is positive, and no function has negative energy; for $q>\hat q$ it is negative, and the constant function has. So the simple kernel of Section \ref{sKer} extends analytically to $d=0$, and with it $u_0$, $T$ and $\cS'''$.
+
+\subsection{The action in the limit}
+At $d=0$ the field $u_0$ is constant along $dS_2$. Take the curve $g=e^{2\nu}g_{dS_2}+e^{2\omega}\ga$ with the two-form $F_q$ unchanged, $2\nu=-(n-2)\omega$, $\omega=e\,S_p$. Its tangent is $u_0$. Per unit volume of $dS_2$
+\begin{equation}\label{V}\cS=\int_{S^n}\Bigl\{nN-\frac{n(n-2)}2|\nabla\omega|^2+V(\omega)\Bigr\},\qquad V(\omega)=2F_0e^{n\omega}-nN(1-q)e^{2\omega}+nNq\,e^{2N\omega} .\end{equation}
+$V'(0)=0$, $V''(0)=2nN(n-2)[1+(n-2)q]$, $V'''(0)=2nN(n-2)[n+2+3n(n-2)q]$. So
+\[\cS''[S_p,S_p]=n(n-2)\bigl\{-k^2+2N(1+(n-2)q)\bigr\}\int S_p^2,\qquad T=2nN(n-2)^2\int S_p^2>0 .\]
+On $S^n$ the means of $(x^TMx)^2$ and $(x^TMx)^3$ are $\frac{2\tr M^2}{(n+1)(n+3)}$ and $\frac{8\tr M^3}{(n+1)(n+3)(n+5)}$, so $\int S_p^3=\frac{4(n+1-2p)}{n+5}\int S_p^2$, and \eqref{q1} gives
+\[q'(0)=-\frac{V'''(0)}{4nN(n-2)^2}\cdot\frac{4(n+1-2p)}{n+5}=-\Bigl(n+2+\frac{6n}N\Bigr)\frac{2(n+1-2p)}{(n-2)(n+5)},\]
+which is \eqref{slope}. $T$ has no zero on $(0,1)$ and is positive for $\rho\to1$; so $T(\rho)>0$ for all $\rho$. $g_D$ is analytic on $(0,1)$ with a non-zero limit at $1$, so its zeros are isolated and there is none near $1$.
+
+\emph{Both sides.} $q(e)-q_2$ takes both signs. The area $A_h$ and the charge of $X(e)$ differ by $O(e^2)$ from those of the static hole $(\rho,q(e))$, which lies on the growing side if and only if $q(e)>q_2$, at a distance of order $e$ from the critical holes. For given $\Lambda$ and $r_h$ the growing side is the one of the larger charges \cite[Theorem 12(b)]{C}. This proves Theorem \ref{T2}.\hfill$\Box$
+
+\subsection{The next charge}
+\begin{proposition}\label{Psecond} Let $D\ge7$. For all $\rho$ close enough to $1$ there is a next charge $Q_2'(\rho)>Q_2(\rho)$ at which the static hole has a regular static perturbation with $l=2$, and $Q_2'^2/r_h^{2N}\to\frac{2n}{(n-1)(3n-2)}$ for $\rho\to1$. The statements of Theorem \ref{T1} hold with $Q_2'$ in place of $Q_2$.\end{proposition}
+\begin{proof} At $d=0$ the first solution after $j=0$ belongs to $j=1$, $\sigma_-=-2F_0$, that is $k^2+2F_0=4N^2q$, $q'=\frac{2n}{N(3n-2)}$. For $n\ge5$, $\hat q<q'<\frac1n$. The field is $G=X$, $\ph=-\frac X{2Nq}$, $\alpha=\beta=-\frac{n-2}2X$. For $l\ge4$ $k^2\ge4n+12>\frac{10n}3-2>2F_0+4N^2q'$, so $\sigma_->0$ and there is no solution; odd $l$ do not matter for $G_p$-invariant fields. Let $R_0=\sqrt{F_0^2+4N^2qk^2}$. Then $\pa_q(\sigma_-+2F_0)=-nN-\frac N{R_0}(2Nk^2-nF_0)<0$, because $2Nk^2=4N(n+1)>nN\ge nF_0$. If the number $T$ of this field were $0$, the argument of Lemma \ref{Lspeed} would give smooth functions $w_e=w_0+O(e)$, $w_0$ a non-zero multiple of $X$, with $(\mathfrak f_qw_e')'=\sigma_-(q)w_e+O(e^2)$ at $q=q'+e$; multiplication by $X$ and integration would give $\pa_q(\sigma_-+2F_0)=0$. So the kernel is simple and $T\ne0$ at $d=0$. Both persist for small $d>0$ on one analytic curve $q=q'(d)$, and by compactness there is no other static solution with $l=2$ between $q_2$ and $q'(d)$. For $d>0$ (R3) holds. The proof in Section \ref{sBr} uses nothing else; $G(1)\ne0$ by Lemma \ref{Lreg}.\end{proof}
+Here $G$ has opposite signs at the two horizons. Near $\rho=1$ the slope of this branch is small, since $\cS'''=0$ at $d=0$ by the symmetry $X\mapsto-X$; we do not know its side.
+
+\section{Areas: proof of Theorem \ref{T3}}\label{sArea}
+\subsection{First law}
+Write a static even field as $g=-\mathsf v^2dt^2+\hat g$, $F=d\Psi\wedge dt$. $\Psi$ is constant on each horizon, because $F$ is regular. One has $R=\hat R-2\Delta\mathsf v/\mathsf v$, $F^2=-2\mathsf v^{-2}|d\Psi|^2$ and $\int\Delta\mathsf v=-(\ka_hA_h+\ka_cA_c)$. Put
+\[\cS_b=\cS-2(\ka_hA_h+\ka_cA_c)=\int\bigl[\mathsf v(\hat R-2\Lambda)+2\mathsf v^{-1}|d\Psi|^2\bigr]\sqrt{\hat g},\qquad\mathcal Q(r)=\int_{S_r}\sqrt{-g}\,F^{rt} .\]
+For every regular field, with its own surface gravities, and for fixed $\Lambda$,
+\begin{equation}\label{var} d\cS_b=\langle\sE,dX\rangle-2\ka_h\,dA_h-2\ka_c\,dA_c-4\bigl[\mathcal Q\,d\Psi\bigr]_{r_h}^{r_c} .\end{equation}
+The interior terms are those of $\cS$. At a horizon $\mathsf v=0$ and the outward normal derivative of $\mathsf v$ is $-\ka$; so $d\int\mathsf v\hat R\sqrt{\hat g}$ has the boundary term $\int\pa_\nu\mathsf v\,\tr_\sigma(d\sigma)\sqrt\sigma=-2\ka\,dA$, $\sigma$ being the metric of the cross section. The last term comes from $4\int\mathsf v^{-1}\pa_\nu\Psi\,d\Psi$. No assumption on the shape of the horizon is used.
+
+$(\mathsf v,\Psi)\mapsto(c\mathsf v,c\Psi)$ multiplies $\cS_b$ by $c$ and does not change the areas. So for solutions, where $\mathcal Q$ is constant, $\cS_b=-4\mathcal Q\,\Delta\Psi$ with $\Delta\Psi=\Psi(r_c)-\Psi(r_h)$. Differentiation along a family of solutions and comparison with \eqref{var} give the first law
+\begin{equation}\label{law} 2\ka_h\,dA_h+2\ka_c\,dA_c=4\,\Delta\Psi\,d\mathcal Q .\end{equation}
+
+\subsection{Comparison}
+Fix a small $e\ne0$, let $q=q(e)$ and $\Delta q=q-q_2=q'(0)e+O(e^2)$. Join the static hole $(\rho,q)$ to $X(e)$ by the fields $X_t$, $0\le t\le e$, given by \eqref{Phi} with this fixed $q$ and with $(\tau(t),u(t))$ of \eqref{curve}. All of them have the same $\Lambda=\Lambda(\rho,q)$. Along the path $\ka_h,\ka_c,\Delta\Psi,\mathcal Q,A_h,A_c$ change by $O(t^2)$, since the first order has $l=2$. Integrate \eqref{var} and use $\cS_b=-4\mathcal Q\Delta\Psi$ at both ends. With $[\,\cdot\,]$ for the value at $X(e)$ minus the value at the hole $(\rho,q)$,
+\begin{equation}\label{cmp} 2\ka_h[A_h]+2\ka_c[A_c]-4\Delta\Psi[\mathcal Q]=\mathcal I+O(e^4),\qquad\mathcal I=\int_0^e\langle\sE(X_t),\pa_tX_t\rangle\,dt .\end{equation}
+Here $X_t$ is the hole plus $tu_0+O(t^2)$, and $\cS_q''[u_0,\cdot]=O(\Delta q)$. So $\langle\sE(X_t),\pa_tX_t\rangle=t\,T\Delta q+\frac{t^2}2\cS'''+O(t^3+t\Delta q^2+t^2\Delta q)$, and with $\cS'''=-2T\,q'(0)$
+\[\mathcal I=\tfr12T\Delta q\,e^2+\tfr16\cS'''e^3+O(e^4)=\tfr16\,T\,\Delta q\,e^2+O(e^4) .\]
+At fixed $\Lambda$ the static holes near $(\rho,q)$ are parametrised by $(A_h,\mathcal Q)$, because $f'(r_h)\ne0$. Let $g'$ be the one with the values of $X(e)$. By \eqref{law} its $A_c$ differs from the one of $(\rho,q)$ by $\frac1{\ka_c}(2\Delta\Psi[\mathcal Q]-\ka_h[A_h])+O(e^4)$. With \eqref{cmp} this is \eqref{area}. The hole $g'$ is at a distance $O(e^2)$ from $(\rho,q)$, so for small $e$ it is on the same side of the critical holes, and $l=2$ grows on it if and only if $\Delta q>0$. $T>0$ by Section \ref{sLim}. If $A_c$ is kept fixed instead of $A_h$, the same steps, with $f'(r_c)\ne0$, give the difference of the $A_h$ with $\ka_h$ in place of $\ka_c$.\hfill$\Box$
+
+\section{All static solutions near the critical hole: proof of Theorem \ref{T4}}\label{sAll}
+\emph{Definition.} Let $g_0$ be the static hole $(\rho,q_2)$. A \emph{static electric field near $g_0$} is a pair of the form \eqref{Phi}, even, with $q=q_2$, $h\in\cR$ and $F=d\Psi\wedge dt$, for which $\tau$, $h$ and $F-F_{q_2}$ are small in $C^{j+2,1/2}$ on $S^2\times S^n$. That the horizons are at $r=1$ and $r=r_c$ is no restriction: move them there by a diffeomorphism. Since $\pa_q\Lambda\ne0$ at fixed $\rho$, there is for each solution a $q$ near $q_2$ for which its cosmological constant is $\Lambda(\rho,q)$; we then use the hole $(\rho,q)$ in \eqref{Phi}. $\tau_h$ and $\tau_c$ are fixed by the surface gravities.
+
+\begin{lemma}\label{Lgauge} After a diffeomorphism of $I\times S^n$ near the identity every solution of \eqref{EM} that is a static electric field close enough to $g_0$ is given by a small zero $(\tau,u)$ of $\Phi(q;\cdot)$.\end{lemma}
+\begin{proof} Let $\hat g=Jg_q$. For an even vector field $\xi=\xi^r\pa_r+\xi^i\pa_i$ in $\cR$ let $\phi_\xi$ be its flow at time $1$ on $I\times S^n$. It preserves both ends and does not involve $t$, so $\phi_\xi^*$ preserves the regular fields with given surface gravities. We look for $\xi$ with $\cG(\xi)=\delta_{\hat g}(\phi_\xi^*g-\hat g)=0$. For $g=\hat g=g_q$ the derivative of $\cG$ at $\xi=0$ is $2\delta\delta^*$. It is elliptic and symmetric on $S^2\times S^n$, and by (R4) its kernel on even fields is $\so(n+1)$, because $\pa_t$ is odd. For every $V\in\so(n+1)$ and every $g$
+\[\int\langle\cG(\xi),V\rangle\,\mathrm{vol}_{\hat g}=\int\langle\phi_\xi^*g-\hat g,\ \delta_{\hat g}^*V\rangle\,\mathrm{vol}_{\hat g}=0,\]
+because $\hat g$ is spherically symmetric and $V$ is a Killing field of it. So for small $\tau$ it is enough to solve the projection of $\cG(\xi)=0$ to $\so(n+1)^\perp$, for $\xi\in\so(n+1)^\perp$. As a map from $C^{j+1,1/2}$ to $C^{j-1,1/2}$ it is continuous in $(\xi,\tau,g)$ with a continuous derivative in $\xi$ if $g$ varies in $C^{j+2,1/2}$. The implicit function theorem gives a small $\xi$. Now $C=0$ for $\phi_\xi^*g$.
+
+$\Psi$ is constant on the horizons, and there is one $\tau_0$ for which $\hat F=JF_q+\tau_0\eta'dr\wedge dt$ has the same potential difference as $F$. Then $\phi_\xi^*F-\hat F=d(Ja)$ with $Ja=a_t\,dt$, $a_t=O(f)$ small. For a static metric $\delta(a_t\,dt)=0$ whenever $a_t$ does not depend on $t$. So $c=0$, and with $\sE=0$ all terms of $\Phi$ vanish. Elliptic regularity gives smoothness.\end{proof}
+
+\emph{Reduced equation.} Let $\Sym$ be the space of the real symmetric matrices of size $n+1$ with trace $0$, $M\in\Sym$, and $\mathsf k\in K_3$. By Lemma \ref{Lker} the kernel on all even fields with $l\ne0$ is $\{u_M\}$. We solve $\Phi(q;\mathsf k+u_M+\text{rest})=0$ up to its component along the $u_M$ and get one analytic equation $\cB(q,\mathsf k,M)=0$ in $\Sym$, which is equivariant under $O(n+1)$ acting by $M\mapsto OMO^T$. $\cB(q,\mathsf k,0)$ is invariant, so it is $0$. The linear part is a multiple of $M$, since $\Sym$ is irreducible. The quadratic part at $(q_2,0)$ is given by the symmetric trilinear form $\cS'''$, an invariant cubic form, so by $\tr M^3$; near $(q_2,0)$ it is an equivariant quadratic map, again a multiple of $(M^2)_0$, where $(\cdot)_0$ is the trace-free part. Hence
+\begin{equation}\label{red}\cB=\tht(q,\mathsf k)\,M+\mathsf c(q,\mathsf k)\,(M^2)_0+O(|M|^3),\quad\tht(q_2,0)=0,\quad\pa_q\tht\ne0,\quad\mathsf c(q_2,0)\ne0 .\end{equation}
+$\pa_q\tht\ne0$ is Lemma \ref{Lspeed}, and $\mathsf c\ne0$ is equivalent to $g_D(\rho)\ne0$. We use $(\tht,\mathsf k)$ as coordinates in place of $(q,\mathsf k)$.
+
+\emph{Its solutions.} Let $M=\ep\mathsf m$, $|\mathsf m|=1$. By \eqref{red} $|\tht|\le\text{const}\cdot|\ep|$; put $\tht=\ep\mathsf t$. Then
+\begin{equation}\label{blow}\mathsf t\,\mathsf m+\mathsf c\,(\mathsf m^2)_0+\ep\,(\cdots)=0 .\end{equation}
+At $\ep=0$ all eigenvalues of $\mathsf m$ satisfy one quadratic equation. So there are two of them, $a>b$, and $a+b=-\mathsf t/\mathsf c$. Up to rotation $\mathsf m=\pm\mathsf m_p$, $\mathsf m_p=M_p/|M_p|$, $1\le p\le\frac{n+1}2$, and $\mathsf t=-\mathsf c\tr\mathsf m^3$. For $p=\frac{n+1}2$ this is $\mathsf t=0$. These are finitely many compact orbits. The derivative of the left side of \eqref{blow} at such a point maps $(\mathsf n,\mathsf t')$, $\tr(\mathsf m\mathsf n)=0$, to $\mathsf t\,\mathsf n+\mathsf c(\mathsf m\mathsf n+\mathsf n\mathsf m)_0+\mathsf t'\mathsf m$. The entries of $\mathsf n$ between the two eigenspaces are multiplied by $\mathsf t+\mathsf c(a+b)=0$; these $\mathsf n$ are tangent to the orbit. A trace-free $\mathsf n$ inside the eigenspace of $a$ is multiplied by $\mathsf t+2\mathsf c\,a=\mathsf c(a-b)$, inside the one of $b$ by $-\mathsf c(a-b)$. $\mathsf t'$ covers the direction $\mathsf m$. So for every $p$, also if $\mathsf t=0$, the kernel is the tangent space of the orbit, and the image consists of all trace-free matrices that are block-diagonal with respect to the two eigenspaces.
+
+If $\mathsf m$ is block-diagonal, so is the left side of \eqref{blow}, because it commutes with the reflection that is $1$ on one block and $-1$ on the other. So the implicit function theorem on block-diagonal matrices gives, for small $\ep$ and $\mathsf k$, exactly one solution near $\mathsf m_p$. By uniqueness it is invariant under $O(p)\times O(n+1-p)$, so it is $\mathsf m_p$ itself, with an analytic $\mathsf t=\mathsf t_p(\ep,\mathsf k)$. A solution near the orbit has two groups of eigenvalues, and a rotation that brings their eigenspaces to the coordinate blocks makes it block-diagonal. So up to rotation all solutions near $0$ with $M\ne0$ are
+\begin{equation}\label{sol} M=\ep\,\mathsf m_p,\qquad\tht=\ep\,\mathsf t_p(\ep,\mathsf k),\qquad1\le p\le\tfr{n+1}2,\qquad\mathsf t_p(0,0)=-\mathsf c\tr\mathsf m_p^3 .\end{equation}
+For $M=0$ the solution is spherically symmetric, so it is a static hole. The solutions \eqref{sol} are invariant under a conjugate of $G_p$, so by Section \ref{sBr} they solve \eqref{EM}. For fixed $p$ they form a family with the four parameters $(\ep,\mathsf k)$. The holes $X(e)$ for ratios near $\rho$, with a scaling and a unit of time, belong to it, and $(e,\rho,\text{scale},\text{unit})\mapsto(\ep,\mathsf k)$ is a local diffeomorphism: for $e=\ep=0$ it is one between parametrisations of the critical holes, and $\pa\ep/\pa e\ne0$. This gives the first statement of Theorem \ref{T4}.
+
+\emph{Counting.} On the static holes $(q,\mathsf k)\mapsto(\Lambda,A_h,Q,\text{unit of time})$ is a local diffeomorphism. For $p<\frac{n+1}2$ $\mathsf t_p\ne0$, so $(\ep,\mathsf k)\mapsto(\tht,\mathsf k)$ is one, too. The four quantities of the solution \eqref{sol} differ from those of the static hole $(\tht,\mathsf k)$ by $O(\ep^2)$. So they are again local coordinates, and $\ep=0$ corresponds to the critical holes. This is the second statement.\hfill$\Box$
+
+\emph{Second variation.} Up to a non-zero factor and to leading order $\cB$ is the gradient of $\frac\tht2\tr M^2+\frac{\mathsf c}3\tr M^3$, the reduced action at fixed $(\tht,\mathsf k)$. At \eqref{sol} its second derivative is, to leading order, $\pm\ep\mathsf c(a-b)$ on trace-free matrices inside the two blocks and $-\tht$ along $M$. If $p\ge2$, both blocks contribute, with opposite signs; if $p=1$, the larger block and the direction $M$ have opposite signs. So for small $\ep\ne0$ no new hole, of any type $p$, is a local maximum or minimum of the reduced action. We draw no conclusion on growing modes from this.
+
+\section{Programs}\label{sProg}
+The proofs in this paper do not use a computer; the one of \cite{L2} does. The folder \texttt{programs} of
+\begin{center}\url{https://github.com/arhancanli/quantavane-black-holes-not-round}\end{center}
+contains tests. All except the first are in floating point and prove nothing.
+\begin{itemize}\setlength{\itemsep}{1pt}
+\item \texttt{check\_formulas.py}: exact rational tests of $V',V'',V'''$, of the threshold, of the numbers in Proposition \ref{Psecond}, of the means over the sphere, of \eqref{slope}, of the linearisation of \eqref{blow} and of \eqref{eps}. In a control one coefficient is changed, and every test must fail.
+\item \texttt{limit\_branch.py}: the branch for $p=1$ in the limit $\rho\to1$, computed from the non-linear ordinary differential equations by shooting, $D=7,8,9,10,12,15$, both signs of $e$. Extrapolated to $e=0$, the slope agrees with \eqref{slope} to about five digits, and the difference of areas at equal $\Lambda$ and charge with \eqref{cmp} to about four.
+\item \texttt{slope.py}: $Q_2$, $u_0$, $T$ and $g_D$ from \eqref{q1} at finite $\rho$. It tests that the first variation of $\cS$ is zero, that $\cS''[u_0,\cdot]=0$ at $Q_2$ and not at another charge, and three critical charges against the intervals of \cite{C}. For $D=7,8,9,10,12,15$ and nine ratios from $0.3$ to $0.995$, that is for 53 holes, $T>0$ and $g_D<0$; one hole ($D=7$, $\rho=0.3$) is too close to extremality to be resolved. Some values of $g_D$:
+\begin{center}\small\begin{tabular}{c|ccccccc|c}
+$\rho$&0.4&0.5&0.6&0.7&0.8&0.9&0.995&limit $1$\\\hline
+$D=7$&$-0.044$&$-0.137$&$-0.256$&$-0.363$&$-0.462$&$-0.619$&$-0.949$&$-0.967$\\
+$D=8$&$-0.162$&$-0.325$&$-0.472$&$-0.572$&$-0.635$&$-0.682$&$-0.693$&$-0.691$\\
+$D=10$&$-0.297$&$-0.463$&$-0.573$&$-0.606$&$-0.581$&$-0.521$&$-0.437$&$-0.432$\\
+$D=15$&$-0.383$&$-0.515$&$-0.576$&$-0.552$&$-0.460$&$-0.339$&$-0.223$&$-0.217$
+\end{tabular}\end{center}
+So in these cases the holes with $e>0$, for $p=1$ longer along the axis, have charges below the critical one.
+\item \texttt{charges.py}: the charges of Section \ref{sWhich}, by a second method.
+\end{itemize}
+No program computes the holes $X(e)$ or their areas at finite $\rho$.
+
+\section*{Status}
+This is a preprint. It has not been peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant. Artificial intelligence was used for assistance. The author takes responsibility for the content.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{BDM} R.~Bousso, O.~DeWolfe, R.~C.~Myers, Unbounded entropy in spacetimes with positive cosmological constant, Found.\ Phys.\ 33 (2003) 297, arXiv:hep-th/0205080.
+\bibitem{C} A.~Canli, Charged static black holes with a cosmological constant: exactly one critical charge in every dimension $D\ge7$, preprint, version 3.3, December 2026, \url{https://github.com/arhancanli/quantavane-charged-black-hole-stability}. Theorems, lemmas and sections are quoted with the numbers of this version.
+\bibitem{L2} A.~Canli, Charged static black holes with a cosmological constant $\Lambda\ge0$: if any mode grows, a mode with $l=2$ grows, preprint, version 1.0, December 2026, \url{https://github.com/arhancanli/quantavane-l2-decides-charged-black-holes}.
+\bibitem{R} A.~Canli, Charged rotating black holes with a positive cosmological constant in every dimension: small rotation in all planes, and an instability, preprint, version 1.0, December 2026, \url{https://github.com/arhancanli/quantavane-rotating-black-holes-every-dimension}.
+\bibitem{CEJ} M.~Corman, W.~E.~East, M.~C.~Johnson, Nonlinear dynamics of flux compactification, arXiv:2105.06434 (2021).
+\bibitem{CLM} V.~Cardoso, M.~Lemos, M.~Marques, On the instability of \RN\ black holes in de~Sitter backgrounds, Phys.\ Rev.\ D 80 (2009) 127502, arXiv:1001.0019.
+\bibitem{CR} M.~G.~Crandall, P.~H.~Rabinowitz, Bifurcation from simple eigenvalues, J.\ Funct.\ Anal.\ 8 (1971) 321.
+\bibitem{DZ} A.~Dahlen, C.~Zukowski, Flux compactifications grow lumps, arXiv:1404.5979 (2014).
+\bibitem{DGSW} O.~J.~C.~Dias, G.~W.~Gibbons, J.~E.~Santos, B.~Way, Static black binaries in de~Sitter space, arXiv:2303.07361 (2023).
+\bibitem{DS} O.~J.~C.~Dias, J.~E.~Santos, Origin of the \RN--de~Sitter instability, Phys.\ Rev.\ D 102 (2020) 124039, arXiv:2005.03673.
+\bibitem{GHP} G.~W.~Gibbons, S.~A.~Hartnoll, C.~N.~Pope, Bohm and Einstein--Sasaki metrics, black holes and cosmological event horizons, Phys.\ Rev.\ D 67 (2003) 084024, arXiv:hep-th/0208031.
+\bibitem{GIS} G.~W.~Gibbons, D.~Ida, T.~Shiromizu, Uniqueness and non-uniqueness of static black holes in higher dimensions, Phys.\ Rev.\ Lett.\ 89 (2002) 041101, arXiv:hep-th/0206049.
+\bibitem{HMR} O.~Hijazi, S.~Montiel, S.~Raulot, Uniqueness of the de~Sitter spacetime among static vacua with positive cosmological constant, arXiv:1502.04090 (2015).
+\bibitem{Hi} P.~Hintz, Uniqueness of Kerr--Newman--de~Sitter black holes with small angular momenta, Ann.\ Henri Poincar\'e 19 (2018) 607, arXiv:1702.05239.
+\bibitem{IMY} A.~Ishibashi, S.~Matsumoto, Y.~Yoneo, A note on no-hair properties of static black holes in four and higher dimensional spacetimes with cosmological constant, arXiv:2310.16395 (2023).
+\bibitem{Kat} D.~Katona, Uniqueness of extremal charged black holes in de~Sitter, arXiv:2403.08467 (2024).
+\bibitem{Kin} S.~Kinoshita, New branch of Kaluza--Klein compactification, Phys.\ Rev.\ D 76 (2007) 124003, arXiv:0710.0707.
+\bibitem{KiM} S.~Kinoshita, S.~Mukohyama, Thermodynamic and dynamical stability of Freund--Rubin compactification, JCAP 06 (2009) 020, arXiv:0903.4782.
+\bibitem{Ko} H.~Kodama, Perturbative uniqueness of black holes near the static limit in arbitrary dimensions, Prog.\ Theor.\ Phys.\ 112 (2004) 249, arXiv:hep-th/0403239.
+\bibitem{KI} H.~Kodama, A.~Ishibashi, Master equations for perturbations of generalized static black holes with charge in higher dimensions, Prog.\ Theor.\ Phys.\ 111 (2004) 29, arXiv:hep-th/0308128.
+\bibitem{KZ} R.~A.~Konoplya, A.~Zhidenko, Instability of higher dimensional charged black holes in the de~Sitter world, Phys.\ Rev.\ Lett.\ 103 (2009) 161101, arXiv:0809.2822.
+\bibitem{LZC} P.-C.~Li, C.-Y.~Zhang, B.~Chen, The fate of instability of de~Sitter black holes at large $D$, JHEP 11 (2019) 042, arXiv:1909.02685.
+\bibitem{Lim} Y.-K.~Lim, Warped branches of flux compactifications, arXiv:1202.3525 (2012).
+\bibitem{McC} S.~McCormick, Static systems with many black holes and positive cosmological constant, arXiv:2612.13691 (2026).
+\bibitem{Ta} K.~Tanabe, Instability of the de~Sitter \RN\ black hole in the $1/D$ expansion, Class.\ Quant.\ Grav.\ 33 (2016) 125016, arXiv:1511.06059.
+\end{thebibliography}
+\end{document}

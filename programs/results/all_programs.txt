@@ -1,0 +1,126 @@
+derivatives of V: 180 of 180 correct ok
+threshold of l = 2: 9 of 9 correct ok
+second charge: 9 of 9 correct ok
+constraint for the second charge: 9 of 9 correct ok
+moments: 4 of 4 correct ok
+type p: tr M^3 / tr M^2: 43 of 43 correct ok
+closed form of the slope: 43 of 43 correct ok
+reduced equation, both signs of the second variation: 43 of 43 correct ok
+horizon formula: 50 of 50 correct ok
+RESULT check_formulas check PASSED
+derivatives of V: 0 of 180 correct ok
+threshold of l = 2: 0 of 9 correct ok
+second charge: 0 of 9 correct ok
+constraint for the second charge: 0 of 9 correct ok
+moments: 0 of 4 correct ok
+type p: tr M^3 / tr M^2: 0 of 43 correct ok
+closed form of the slope: 0 of 43 correct ok
+reduced equation, both signs of the second variation: 0 of 43 correct ok
+horizon formula: 0 of 50 correct ok
+RESULT check_formulas control PASSED
+D=7: round solution: radius^2-1 = 0.0e+00, amplitude 0.0e+00; control with wrong exponent, constraint = 1.1e-02 ok
+  e=+0.00128 q-qhat=-0.004875 slope=-3.80165 (predicted at e=0: -3.86667)  area difference=-3.8791e-07  /predicted=0.8601  constraint=5e-09 ok
+  e=-0.00110 q-qhat=+0.004319 slope=-3.92412 (predicted at e=0: -3.86667)  area difference=+3.4232e-07  /predicted=1.1630  constraint=4e-09 ok
+  e=+0.00024 q-qhat=-0.000929 slope=-3.85429 (predicted at e=0: -3.86667)  area difference=-2.9472e-09  /predicted=0.9702  constraint=5e-09 ok
+  e=-0.00023 q-qhat=+0.000907 slope=-3.87874 (predicted at e=0: -3.86667)  area difference=+2.8750e-09  /predicted=1.0308  constraint=4e-09 ok
+  interpolated to e=0: slope -3.86667 / -3.86667, area ratio 1.0000 / 1 ok
+D=8: round solution: radius^2-1 = 0.0e+00, amplitude 0.0e+00; control with wrong exponent, constraint = 4.4e-03 ok
+  e=+0.00248 q-qhat=-0.008182 slope=-3.29657 (predicted at e=0: -3.45455)  area difference=-2.2901e-06  /predicted=0.8520  constraint=2e-08 ok
+  e=-0.00216 q-qhat=+0.007771 slope=-3.60231 (predicted at e=0: -3.45455)  area difference=+2.2685e-06  /predicted=1.1763  constraint=1e-08 ok
+  e=+0.00047 q-qhat=-0.001608 slope=-3.42371 (predicted at e=0: -3.45455)  area difference=-1.8313e-08  /predicted=0.9683  constraint=2e-08 ok
+  e=-0.00046 q-qhat=+0.001591 slope=-3.48497 (predicted at e=0: -3.45455)  area difference=+1.8277e-08  /predicted=1.0329  constraint=1e-08 ok
+  interpolated to e=0: slope -3.45454 / -3.45455, area ratio 1.0000 / 1 ok
+D=9: round solution: radius^2-1 = -1.1e-16, amplitude 0.0e+00; control with wrong exponent, constraint = 5.9e-03 ok
+  e=+0.00257 q-qhat=-0.007697 slope=-2.99654 (predicted at e=0: -3.20000)  area difference=-3.2978e-06  /predicted=0.8483  constraint=4e-08 ok
+  e=-0.00229 q-qhat=+0.007770 slope=-3.40008 (predicted at e=0: -3.20000)  area difference=+3.6749e-06  /predicted=1.1830  constraint=4e-08 ok
+  e=+0.00049 q-qhat=-0.001552 slope=-3.15944 (predicted at e=0: -3.20000)  area difference=-2.7718e-08  /predicted=0.9673  constraint=4e-08 ok
+  e=-0.00048 q-qhat=+0.001555 slope=-3.24042 (predicted at e=0: -3.20000)  area difference=+2.8323e-08  /predicted=1.0339  constraint=4e-08 ok
+  interpolated to e=0: slope -3.20000 / -3.20000, area ratio 1.0000 / 1 ok
+D=10: round solution: radius^2-1 = 2.2e-16, amplitude 0.0e+00; control with wrong exponent, constraint = 5.8e-03 ok
+  e=+0.00234 q-qhat=-0.006547 slope=-2.79843 (predicted at e=0: -3.02564)  area difference=-3.4159e-06  /predicted=0.8451  constraint=8e-08 ok
+  e=-0.00212 q-qhat=+0.006918 slope=-3.25747 (predicted at e=0: -3.02564)  area difference=+4.1800e-06  /predicted=1.1879  constraint=8e-08 ok
+  e=+0.00045 q-qhat=-0.001344 slope=-2.97968 (predicted at e=0: -3.02564)  area difference=-2.9827e-08  /predicted=0.9666  constraint=8e-08 ok
+  e=-0.00044 q-qhat=+0.001359 slope=-3.07179 (predicted at e=0: -3.02564)  area difference=+3.1057e-08  /predicted=1.0347  constraint=8e-08 ok
+  interpolated to e=0: slope -3.02564 / -3.02564, area ratio 1.0000 / 1 ok
+D=12: round solution: radius^2-1 = 0.0e+00, amplitude 0.0e+00; control with wrong exponent, constraint = 4.9e-03 ok
+  e=+0.00178 q-qhat=-0.004548 slope=-2.55158 (predicted at e=0: -2.80000)  area difference=-2.7542e-06  /predicted=0.8390  constraint=3e-07 ok
+  e=-0.00166 q-qhat=+0.005099 slope=-3.06564 (predicted at e=0: -2.80000)  area difference=+3.8347e-06  /predicted=1.1966  constraint=3e-07 ok
+  e=+0.00035 q-qhat=-0.000955 slope=-2.74883 (predicted at e=0: -2.80000)  area difference=-2.5301e-08  /predicted=0.9652  constraint=3e-07 ok
+  e=-0.00034 q-qhat=+0.000977 slope=-2.85186 (predicted at e=0: -2.80000)  area difference=+2.7037e-08  /predicted=1.0362  constraint=3e-07 ok
+  interpolated to e=0: slope -2.80000 / -2.80000, area ratio 1.0000 / 1 ok
+D=15: round solution: radius^2-1 = 2.2e-16, amplitude 0.0e+00; control with wrong exponent, constraint = 3.8e-03 ok
+  e=+0.00118 q-qhat=-0.002780 slope=-2.34803 (predicted at e=0: -2.60606)  area difference=-1.7167e-06  /predicted=0.8308  constraint=1e-06 ok
+  e=-0.00113 q-qhat=+0.003269 slope=-2.89236 (predicted at e=0: -2.60606)  area difference=+2.6754e-06  /predicted=1.2082  constraint=1e-06 ok
+  e=+0.00023 q-qhat=-0.000594 slope=-2.55218 (predicted at e=0: -2.60606)  area difference=-1.6461e-08  /predicted=0.9633  constraint=1e-06 ok
+  e=-0.00023 q-qhat=+0.000614 slope=-2.66108 (predicted at e=0: -2.60606)  area difference=+1.7993e-08  /predicted=1.0383  constraint=1e-06 ok
+  interpolated to e=0: slope -2.60606 / -2.60606, area ratio 1.0000 / 1 ok
+RESULT limit_branch PASSED
+control D=7 rho=0.6: Q_2/Q_ext=0.98078, published interval 0.98-0.9816 ok
+control D=9 rho=0.8: Q_2/Q_ext=0.79536, published interval 0.7871-0.8036 ok
+control D=11 rho=0.5: Q_2/Q_ext=0.89853, published interval 0.8944-0.9026 ok
+ D  rho  Q2/Qext  eqs(unused)  1st var   2nd var   off-critical  wrong field   T        q_1/(D-1-2p)   limit rho->1
+ 7 0.300 0.99981  NOT RESOLVED: the unused equations are violated by 6e-02, Q_2 is too close to Q_ext for 128 points; row not used
+ 7 0.400 0.99783  8.6e-07     5.2e-16  3.0e-13  2.0e-04      6.3e-05      12.845  -0.04361      -0.96667 ok
+ 7 0.500 0.99141  1.9e-07     1.3e-15  8.1e-14  8.1e-04      2.5e-04      14.150  -0.13744      -0.96667 ok
+ 7 0.600 0.98078  4.4e-08     6.3e-16  1.6e-14  2.2e-03      6.3e-04      15.521  -0.25574      -0.96667 ok
+ 7 0.700 0.96914  1.9e-08     4.1e-16  2.0e-14  5.0e-03      1.3e-03      16.327  -0.36279      -0.96667 ok
+ 7 0.800 0.95889  4.4e-09     8.3e-18  2.3e-14  1.1e-02      2.5e-03      15.691  -0.46216      -0.96667 ok
+ 7 0.900 0.94722  3.5e-09     3.8e-16  8.2e-14  3.4e-02      4.3e-03      12.568  -0.61943      -0.96667 ok
+ 7 0.970 0.92832  1.7e-07     1.2e-14  6.3e-13  1.3e-01      5.2e-03       6.970  -0.85138      -0.96667 ok
+ 7 0.995 0.91584  5.3e-06     9.4e-15  8.9e-12  1.4e-01      6.9e-03       1.660  -0.94920      -0.96667 ok
+ 8 0.300 0.99672  3.7e-06     3.8e-16  1.1e-12  3.1e-05      1.1e-05      21.004  -0.04731      -0.69091 ok
+ 8 0.400 0.98576  9.3e-08     3.9e-16  2.0e-14  1.7e-04      7.6e-05      23.254  -0.16238      -0.69091 ok
+ 8 0.500 0.96370  1.3e-08     1.6e-15  1.1e-14  6.0e-04      2.9e-04      26.756  -0.32478      -0.69091 ok
+ 8 0.600 0.93314  7.5e-10     2.4e-16  1.2e-14  1.5e-03      7.3e-04      31.358  -0.47192      -0.69091 ok
+ 8 0.700 0.89974  6.8e-10     3.0e-16  7.7e-15  3.0e-03      1.5e-03      36.246  -0.57151      -0.69091 ok
+ 8 0.800 0.86642  1.3e-10     4.7e-16  3.0e-14  5.9e-03      2.9e-03      39.785  -0.63453      -0.69091 ok
+ 8 0.900 0.82858  5.1e-09     1.4e-15  1.0e-13  1.8e-02      4.9e-03      37.798  -0.68223      -0.69091 ok
+ 8 0.970 0.79303  4.4e-08     1.7e-15  4.2e-13  4.6e-02      4.9e-03      20.999  -0.69671      -0.69091 ok
+ 8 0.995 0.77780  1.3e-06     1.7e-14  3.0e-12  6.5e-02      4.9e-03       4.545  -0.69251      -0.69091 ok
+ 9 0.300 0.99096  3.2e-07     1.1e-15  6.9e-14  1.4e-05      6.3e-06      32.461  -0.09646      -0.53333 ok
+ 9 0.400 0.97111  2.3e-08     1.9e-15  6.3e-15  9.2e-05      5.0e-05      36.414  -0.24560      -0.53333 ok
+ 9 0.500 0.93689  1.4e-09     7.1e-16  6.3e-15  3.3e-04      2.1e-04      42.822  -0.41719      -0.53333 ok
+ 9 0.600 0.89206  4.0e-10     5.0e-18  2.3e-14  8.4e-04      5.9e-04      52.048  -0.54660      -0.53333 ok
+ 9 0.700 0.84347  5.2e-10     5.5e-16  2.3e-14  1.8e-03      1.3e-03      63.640  -0.60864      -0.53333 ok
+ 9 0.800 0.79536  1.6e-10     2.7e-16  7.4e-14  4.1e-03      2.4e-03      75.475  -0.61864      -0.53333 ok
+ 9 0.900 0.74469  1.0e-09     1.2e-15  8.2e-14  1.0e-02      3.9e-03      78.323  -0.59570      -0.53333 ok
+ 9 0.970 0.70305  3.5e-08     1.6e-15  1.1e-13  2.2e-02      3.9e-03      45.486  -0.55717      -0.53333 ok
+ 9 0.995 0.68653  9.5e-07     2.5e-14  1.4e-12  2.8e-02      4.4e-03       9.929  -0.53761      -0.53333 ok
+10 0.300 0.98469  7.2e-09     7.8e-16  5.4e-16  6.6e-06      2.8e-06      46.292  -0.13504      -0.43223 ok
+10 0.400 0.95797  4.3e-09     1.7e-15  3.4e-15  5.1e-05      2.8e-05      52.306  -0.29669      -0.43223 ok
+10 0.500 0.91538  1.4e-09     1.5e-16  9.4e-15  2.1e-04      1.4e-04      62.202  -0.46272      -0.43223 ok
+10 0.600 0.86092  2.1e-10     5.9e-16  2.7e-15  5.7e-04      4.4e-04      77.217  -0.57251      -0.43223 ok
+10 0.700 0.80175  2.6e-10     3.0e-16  2.2e-14  1.3e-03      1.0e-03      97.990  -0.60553      -0.43223 ok
+10 0.800 0.74330  7.8e-10     4.0e-16  3.1e-14  2.9e-03      2.0e-03     122.919  -0.58064      -0.43223 ok
+10 0.900 0.68416  3.9e-10     2.3e-16  6.3e-14  7.0e-03      3.2e-03     137.435  -0.52137      -0.43223 ok
+10 0.970 0.63839  6.9e-09     1.2e-15  1.0e-13  1.4e-02      3.5e-03      84.870  -0.46207      -0.43223 ok
+10 0.995 0.62080  7.6e-07     3.1e-14  2.2e-12  1.8e-02      4.0e-03      18.970  -0.43736      -0.43223 ok
+12 0.300 0.97356  1.8e-08     1.4e-15  2.2e-15  1.0e-06      4.1e-07      81.109  -0.18458      -0.31111 ok
+12 0.400 0.93776  1.8e-09     2.7e-15  2.0e-15  1.3e-05      6.6e-06      92.292  -0.35028      -0.31111 ok
+12 0.500 0.88516  1.2e-09     1.1e-15  2.9e-15  7.6e-05      4.9e-05     110.763  -0.50020      -0.31111 ok
+12 0.600 0.81929  9.5e-10     6.1e-16  7.5e-15  2.7e-04      2.1e-04     140.265  -0.58260      -0.31111 ok
+12 0.700 0.74663  3.0e-10     6.8e-16  1.5e-14  7.0e-04      6.1e-04     185.955  -0.58100      -0.31111 ok
+12 0.800 0.67391  3.1e-10     4.4e-16  4.3e-14  1.6e-03      1.3e-03     252.291  -0.51661      -0.31111 ok
+12 0.900 0.60263  7.6e-10     1.4e-15  6.5e-14  3.9e-03      2.3e-03     320.043  -0.42110      -0.31111 ok
+12 0.970 0.55048  1.5e-08     1.9e-15  3.3e-14  8.1e-03      3.0e-03     225.730  -0.34488      -0.31111 ok
+12 0.995 0.53099  5.6e-07     3.7e-14  3.0e-13  1.1e-02      3.6e-03      53.524  -0.31674      -0.31111 ok
+15 0.300 0.96140  5.5e-09     3.2e-15  1.3e-15  4.9e-08      1.7e-08     151.266  -0.22212      -0.21717 ok
+15 0.400 0.91804  3.5e-09     2.3e-15  7.0e-16  1.3e-06      6.1e-07     172.882  -0.38293      -0.21717 ok
+15 0.500 0.85801  2.4e-09     2.1e-15  8.8e-16  1.4e-05      8.8e-06     208.212  -0.51510      -0.21717 ok
+15 0.600 0.78405  1.2e-09     7.6e-17  1.1e-15  8.2e-05      6.4e-05     265.898  -0.57613      -0.21717 ok
+15 0.700 0.70079  1.1e-09     1.2e-15  7.1e-16  3.0e-04      2.7e-04     362.484  -0.55154      -0.21717 ok
+15 0.800 0.61460  7.6e-10     2.5e-16  7.3e-15  7.9e-04      7.6e-04     526.833  -0.45966      -0.21717 ok
+15 0.900 0.53010  1.2e-09     8.0e-16  4.8e-14  2.0e-03      1.6e-03     771.636  -0.33853      -0.21717 ok
+15 0.970 0.47024  1.6e-08     1.2e-15  1.5e-14  4.6e-03      2.5e-03     658.790  -0.25235      -0.21717 ok
+15 0.995 0.44825  7.2e-07     3.7e-14  4.4e-13  6.7e-03      3.0e-03     171.791  -0.22291      -0.21717 ok
+rows not used: [(7, 0.3)]
+RESULT slope PASSED
+control D=9 rho=0.8: [0.79536, 0.99792], published interval 0.7871-0.8036 ok
+control D=7 rho=0.6: [0.98078], published interval 0.98-0.9816 ok
+control D=11 rho=0.5: [0.89853], published interval 0.8944-0.9026 ok
+D=8 rho=0.5 {2: [0.9637], 3: [], 4: []} ok
+D=8 rho=0.95 {2: [0.80424, 0.97892, 0.99796], 3: [], 4: []} ok
+D=14 rho=0.5 {2: [0.86546], 3: [0.97853], 4: [0.99827]} ok
+D=14 rho=0.95 {2: [0.50926, 0.94681, 0.99523], 3: [0.99404], 4: []} ok
+RESULT charges PASSED
+ALL PASSED
