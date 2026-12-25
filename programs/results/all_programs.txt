@@ -55,6 +55,25 @@ D=15: round solution: radius^2-1 = 2.2e-16, amplitude 0.0e+00; control with wron
   e=-0.00023 q-qhat=+0.000614 slope=-2.66108 (predicted at e=0: -2.60606)  area difference=+1.7993e-08  /predicted=1.0383  constraint=1e-06 ok
   interpolated to e=0: slope -2.60606 / -2.60606, area ratio 1.0000 / 1 ok
 RESULT limit_branch PASSED
+numbers of the four kinds at e = 0, predicted value in brackets
+D=7 p=1: (B) +6.0000 [+6]  (r) -4.0000 [-4]  (m) -0.0000 [+0]   equations solved to 7e-16 ok
+          control, field term 2 per cent off, at e = 0.001: (B) -5.1  (r) -14.5  (m) -10.7 wrong, as it must be
+D=7 p=2: (A) -6.0003 [-6]  (B) +5.9997 [+6]  (r) -2.0003 [-2]  (m) -0.0003 [+0]   equations solved to 1e-09 ok
+          control, field term 2 per cent off, at e = 0.001: (A) -17.3  (B) -5.6  (r) -13.4  (m) -11.4 wrong, as it must be
+D=7 p=3: (A) -6.0000 [-6]  (B) +6.0000 [+6]  (r) -0.0000 [+0]  (m) -0.0000 [+0]   equations solved to 5e-14 ok
+          control, field term 2 per cent off, at e = 0.001: (A) -18.3  (B) -6.2  (r) -12.3  (m) -12.2 wrong, as it must be
+D=8 p=1: (B) +7.0000 [+7]  (r) -5.0000 [-5]  (m) -0.0000 [+0]   equations solved to 1e-15 ok
+          control, field term 2 per cent off, at e = 0.001: (B) -1.6  (r) -13.2  (m) -8.3 wrong, as it must be
+D=8 p=2: (A) -7.0005 [-7]  (B) +6.9995 [+7]  (r) -3.0005 [-3]  (m) -0.0005 [+0]   equations solved to 2e-09 ok
+          control, field term 2 per cent off, at e = 0.001: (A) -15.4  (B) -1.7  (r) -11.6  (m) -8.6 wrong, as it must be
+D=8 p=3: (A) -7.0000 [-7]  (B) +7.0000 [+7]  (r) -1.0000 [-1]  (m) -0.0000 [+0]   equations solved to 2e-12 ok
+          control, field term 2 per cent off, at e = 0.001: (A) -15.8  (B) -1.9  (r) -9.9  (m) -8.8 wrong, as it must be
+D=10 p=1: (B) +9.0000 [+9]  (r) -7.0000 [-7]  (m) -0.0000 [+0]   equations solved to 8e-16 ok
+          control, field term 2 per cent off, at e = 0.001: (B) +3.2  (r) -12.2  (m) -5.4 wrong, as it must be
+D=10 p=4: (A) -9.0000 [-9]  (B) +9.0000 [+9]  (r) -1.0000 [-1]  (m) -0.0000 [+0]   equations solved to 3e-13 ok
+          control, field term 2 per cent off, at e = 0.001: (A) -14.8  (B) +3.2  (r) -7.0  (m) -5.8 wrong, as it must be
+d(rate of l = 2 on the round solution)/dq in units of the surface gravity, from the formula of the paper: D=7: 19.059, D=8: 11.667, D=10: 12.765
+RESULT block_rates PASSED
 control D=7 rho=0.6: Q_2/Q_ext=0.98078, published interval 0.98-0.9816 ok
 control D=9 rho=0.8: Q_2/Q_ext=0.79536, published interval 0.7871-0.8036 ok
 control D=11 rho=0.5: Q_2/Q_ext=0.89853, published interval 0.8944-0.9026 ok

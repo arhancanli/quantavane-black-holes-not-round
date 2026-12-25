@@ -16,5 +16,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install numpy
-      - name: All programs with their controls, five result lines, all passed
+      - name: All programs with their controls, six result lines, all passed
         run: ./run_and_check.sh
